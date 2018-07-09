@@ -1,5 +1,5 @@
 
-# Before Running #
+# Recording audio from the sound card #
 
 If you want _windows-shazam_ to hear your music clearly, you may want it to listen on your sound card, so it will record **only** the audio from your computer.
 _windows-shazam_ will always listen to your default microphone, so you'd have to change your default microphone.
